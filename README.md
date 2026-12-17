@@ -1,6 +1,6 @@
 ## Olá , eu sou o Daniel. 👋
 
-- 📚 Sou estudante de Engenharia de Telecomunicações do IFSC (Instituto Federal de Santa Catarina) campus São José, atualmente no sexto semestre 2025.2.
+- 📚 Sou estudante de Engenharia de Telecomunicações do IFSC (Instituto Federal de Santa Catarina) campus São José.
 - 📡 Possuo conhecimentos em C, Java, Matlab, Vhdl, Python, JS, HTML, CSS e Ladder.
 
 # Linguagens
